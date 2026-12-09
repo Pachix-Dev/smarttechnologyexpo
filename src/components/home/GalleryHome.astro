@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+
+import { useTranslations, getTranslation } from "../../utils/translations";
+// ✨ Una sola línea para cargar traducciones!
+const { locale, translations } = await useTranslations(Astro.props, Astro);
+// 🎯 Helper para traducciones más elegante
+const tr = (key: string, fallback: string = "") =>
+  getTranslation(translations, key, fallback);
+
+interface Props {
+  gallery: {
+    src: string;
+    alt: string;
+    width?: number;
+    height?: number;
+  }[];
+}
+
+const { gallery } = Astro.props;
+---
+<section class="ds-gallery-home container mx-auto my-8 px-4 md:my-16">
+  <h2 class="ds-title-gallery ">
+    {locale === 'es' ? 'GALERIA' : 'GALLERY'} 2026
+  </h2>
+  <div class="grid grid-cols-2 items-start gap-4 md:grid-cols-4">
+    {gallery.map(({ src, alt, width, height }) => (
+      <img
+        class="aspect-video h-auto w-full object-cover"
+        src={src}
+        alt={alt}
+        width={width}
+        height={height}
+        loading="lazy"
+        decoding="async"
+      />
+    ))}
+  </div>
+</section>
+<style>
+  .ds-title-gallery {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 900;
+    font-style: italic;
+    color: #b71c1c;
+    margin: 0 0 1.5rem 0;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+    text-align: center;
+    padding: 0;
+  }
+</style>

@@ -23,9 +23,12 @@ import ExhibitorsGrid2026 from "./ExhibitorsGrid2026.astro";
 import BannerPublicity from "./BannerPublicity.astro";
 import DownloadDirectory from "./DownloadDirectory.astro";
 import ExhibitorForm from "../formExpositores/ExhibitorForm.astro";
+import GalleryHome from "./GalleryHome.astro";
 export interface Props {
   locale?: string;
 }
+
+import { galleryDataHome2026 } from "../../data/gallery_data.js";
 
 // Una sola línea para cargar traducciones!
 const { locale, translations } = await useTranslations(Astro.props, Astro);
@@ -62,6 +65,7 @@ const tr = (key: string, fallback: string = "") =>
   <DisplaySegments />
   <DirectorySection />
   <ExhibitorForm />
+  <GalleryHome gallery={galleryDataHome2026}/>
   <ExhibitorsGrid2026 />
   <!-- <BannerPublicity /> -->
   <Buyers />
