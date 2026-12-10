@@ -1461,6 +1461,49 @@ const gallery2024: ImageObject[] = [
     { src: '/img/gallery/2024/itm_2024_12.webp', width: 1024, height: 683 },
 ]
 
+const gallery2026: ImageObject[] = [
+    { src: '/img/gallery/2026/entrada_01.webp', width: 1672, height: 941 },
+    { src: '/img/gallery/2026/entrada_02.webp', width: 1448, height: 1086 },
+    { src: '/img/gallery/2026/inaguracion_01.webp', width: 7853, height: 4417 },
+    { src: '/img/gallery/2026/inaguracion_02.webp', width: 1616, height: 1080 },
+    { src: '/img/gallery/2026/inaguracion_03.webp', width: 7749, height: 4358 },
+    { src: '/img/gallery/2026/inaguracion_04.webp', width: 3840, height: 2160 },
+    { src: '/img/gallery/2026/inaguracion_05.webp', width: 7451, height: 4190 },
+    { src: '/img/gallery/2026/inaguracion_06.webp', width: 3840, height: 2160 },
+    { src: '/img/gallery/2026/inaguracion_07.webp', width: 7853, height: 4417 },
+    { src: '/img/gallery/2026/inaguracion_08.webp', width: 2148, height: 2686 },
+    { src: '/img/gallery/2026/inaguracion_09.webp', width: 3840, height: 2160 },
+    { src: '/img/gallery/2026/inaguracion_10.webp', width: 1616, height: 1080 },
+    { src: '/img/gallery/2026/mujeres_01.webp', width: 3840, height: 2160 },
+    { src: '/img/gallery/2026/mujeres_02.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/mujeres_03.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/mujeres_04.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/mujeres_05.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/mujeres_06.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/mujeres_07.webp', width: 2048, height: 1365 },
+    { src: '/img/gallery/2026/piso_01.webp', width: 5545, height: 4436 },
+    { src: '/img/gallery/2026/piso_02.webp', width: 6563, height: 3692 },
+    { src: '/img/gallery/2026/piso_03.webp', width: 7935, height: 4462 },
+    { src: '/img/gallery/2026/piso_04.webp', width: 5590, height: 4472 },
+    { src: '/img/gallery/2026/piso_05.webp', width: 7930, height: 4460 },
+    { src: '/img/gallery/2026/piso_06.webp', width: 7952, height: 4472 },
+    { src: '/img/gallery/2026/piso_07.webp', width: 6614, height: 5291 },
+    { src: '/img/gallery/2026/piso_08.webp', width: 7834, height: 4406 },
+    { src: '/img/gallery/2026/piso_09.webp', width: 7690, height: 4326 },
+    { src: '/img/gallery/2026/piso_10.webp', width: 7632, height: 5091 },
+    { src: '/img/gallery/2026/piso_11.webp', width: 6220, height: 4976 },
+    { src: '/img/gallery/2026/piso_12.webp', width: 3896, height: 2246 },
+    { src: '/img/gallery/2026/piso_13.webp', width: 7906, height: 4446 },
+    { src: '/img/gallery/2026/piso_14.webp', width: 7808, height: 4391 },
+    { src: '/img/gallery/2026/piso_15.webp', width: 6372, height: 5098 },
+    { src: '/img/gallery/2026/ur_concurso_02.webp', width: 5712, height: 3213 },
+    { src: '/img/gallery/2026/ur_concurso_03.webp', width: 5712, height: 3213 },
+    { src: '/img/gallery/2026/ur_concurso_04.webp', width: 5712, height: 3213 },
+    { src: '/img/gallery/2026/ur_concurso_05.webp', width: 5712, height: 3213 },
+    { src: '/img/gallery/2026/ur_concurso_06.webp', width: 5712, height: 3213 },
+    { src: '/img/gallery/2026/ur_concurso_07.webp', width: 5712, height: 3213 },
+]
+
 const galleryExpositores2023: ImageObject[] = [
     {
         "src": "/img/gallery/2023/expositores1.jpg",
@@ -2329,6 +2372,7 @@ const octoker2024: ImageObject[] = [
 ]
 
 export {
+    gallery2026,
     gallery2019,
     gallery2020,
     gallery2021,

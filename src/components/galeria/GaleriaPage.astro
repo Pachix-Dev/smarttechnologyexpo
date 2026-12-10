@@ -9,6 +9,7 @@ import {
   mtech2024,
   octoker2024,
   gallery2024,
+  gallery2026,
   galleryConferencias2024,
 } from '../../data/constans_gallery_by_year.ts'
 export interface Props {
@@ -51,7 +52,36 @@ const tr = (key: string, fallback: string = '') =>
 
   <!-- Gallery Sections -->
   <div class='container mx-auto px-4 py-16'>
-    <!-- ITM 2024 Section -->
+
+    <!-- STE 2026 -->
+     <section class="mb-20" data-aos="fade-up" data-aos-duration="800">
+      <div class="flex items-center justify-between mb-8">
+        <div class="flex items-center gap-4">
+          <div class="w-2 h-12 bg-red-600 rounded-full"></div>
+          <div>
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+              {tr('gallery.ste_2026')}
+            </h2>
+            <p class="text-gray-600 mt-1">
+              {gallery2026.length}  {tr('gallery.total_photos')}
+            </p>
+          </div>
+        </div>
+        <!-- <div
+          class="hidden md:flex w-20 h-20 bg-red-50 rounded-2xl items-center justify-center text-red-600 text-2xl font-bold"
+        >
+          2026
+        </div> -->
+      </div>
+      <Gallery
+        images={gallery2026}
+        galleryID="gallery-expositores-2026"
+        class="mt-8"
+      />
+     </section>
+
+
+    <!-- ITM 2024 Section
     <section class='mb-20' data-aos='fade-up' data-aos-duration='800'>
       <div class='flex items-center justify-between mb-8'>
         <div class='flex items-center gap-4'>
@@ -79,7 +109,7 @@ const tr = (key: string, fallback: string = '') =>
       />
     </section>
 
-    <!-- Divider -->
+    Divider
     <div
       class='flex items-center justify-center gap-4 my-16'
       data-aos='zoom-in'
@@ -107,7 +137,7 @@ const tr = (key: string, fallback: string = '') =>
       </div>
     </div>
 
-    <!-- Conferences Section -->
+    Conferences Section
     <section class='mb-20' data-aos='fade-up' data-aos-duration='800'>
       <div class='flex items-center justify-between mb-8'>
         <div class='flex items-center gap-4'>
@@ -143,7 +173,7 @@ const tr = (key: string, fallback: string = '') =>
       />
     </section>
 
-    <!-- Startup Pitch -->
+    Startup Pitch
     <section data-aos='fade-up' data-aos-duration='800'>
       <div class='flex items-center gap-4 mb-6'>
         <div class='w-2 h-10 bg-purple-600 rounded-full'></div>
@@ -164,7 +194,7 @@ const tr = (key: string, fallback: string = '') =>
       />
     </section>
 
-    <!-- ITMujeres -->
+    ITMujeres
     <section class='mt-10' data-aos='fade-up' data-aos-duration='800'>
       <div class='flex items-center gap-4 mb-6'>
         <div class='w-2 h-10 bg-pink-600 rounded-full'></div>
@@ -185,7 +215,7 @@ const tr = (key: string, fallback: string = '') =>
       />
     </section>
 
-    <!-- M-Tech -->
+    M-Tech
     <section class='mt-10' data-aos='fade-in' data-aos-duration='800'>
       <div class='flex items-center gap-4 mb-6'>
         <div class='w-2 h-10 bg-indigo-600 rounded-full'></div>
@@ -202,7 +232,7 @@ const tr = (key: string, fallback: string = '') =>
       <Gallery images={mtech2024} galleryID='m-tech-2024' class='mt-6' />
     </section>
 
-    <!-- Oktoberfest -->
+    Oktoberfest
     <section class='mt-10' data-aos='fade-in' data-aos-duration='800'>
       <div class='flex items-center gap-4 mb-6'>
         <div class='w-2 h-10 bg-amber-600 rounded-full'></div>
@@ -217,7 +247,7 @@ const tr = (key: string, fallback: string = '') =>
         </div>
       </div>
       <Gallery images={octoker2024} galleryID='oktober-2024' class='mt-6' />
-    </section>
+    </section> -->
   </div>
 </Layout>
 
