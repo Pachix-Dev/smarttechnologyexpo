@@ -24,11 +24,10 @@ import BannerPublicity from "./BannerPublicity.astro";
 import DownloadDirectory from "./DownloadDirectory.astro";
 import ExhibitorForm from "../formExpositores/ExhibitorForm.astro";
 import GalleryHome from "./GalleryHome.astro";
+
 export interface Props {
   locale?: string;
 }
-
-import { galleryDataHome2026 } from "../../data/gallery_data.js";
 
 // Una sola línea para cargar traducciones!
 const { locale, translations } = await useTranslations(Astro.props, Astro);
@@ -43,10 +42,7 @@ const tr = (key: string, fallback: string = "") =>
 >
   <!-- <HomePopup client:load language={locale} /> -->
   <!-- Key visual 2027 como hero principal -->
-  <section
-    class=" bg-[#111111] h-auto"
-    aria-label="Smart Technology Expo 2027"
-  >
+  <section class="bg-[#111111] h-auto" aria-label="Smart Technology Expo 2027">
     <img
       class="mx-auto"
       src="/img/imagen_2027/key_visual_ste_2027_v3.webp"
@@ -64,8 +60,8 @@ const tr = (key: string, fallback: string = "") =>
   <!-- <Countdown /> -->
   <DisplaySegments />
   <DirectorySection />
-  <ExhibitorForm />
-  <GalleryHome gallery={galleryDataHome2026}/>
+  <!-- <ExhibitorForm /> -->
+  <GalleryHome />
   <ExhibitorsGrid2026 />
   <!-- <BannerPublicity /> -->
   <Buyers />
