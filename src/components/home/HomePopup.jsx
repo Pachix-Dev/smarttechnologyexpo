@@ -7,17 +7,17 @@ const HomePopup = ({ language }) => {
 
     return (
       <div className="fixed inset-0 z-9999 flex items-center justify-center">
-        <div className="w-[610px] text-center relative p-2">
+        <div className="w-[1010px] text-center relative p-2">
           <div className="flex justify-center items-center w-full">
-            <a href={language === "es" ? "/talleres-csia" : "/en/talleres-csia"} rel="noopener noreferrer">
+            {/* <a href={language === "es" ? "https://smarttechnologyexpo.mx/premio-itzamna-2026/" : "https://smarttechnologyexpo.mx/en/premio-itzamna-2026/"} target="_blank" rel="noopener noreferrer"> */}
               <img
-              src={language === "es" ? "/img/banner_csia_es.webp" : "/img/banner_csia_en.webp"}
-              alt={language === "es" ? "Premio ITZMNA 2026" : "ITZMNA Award 2026"}
+              src={language === "es" ? "/img/banner_navidad_es.gif" : "/img/banner_navidad_en.gif"}
+              alt={language === "es" ? "Navidad IGECo 2026" : "Navidad IGECo 2026"}
               className="mb-4 rounded-lg block shadow-lg shadow-white/30"
             />
-            </a>
+            {/* </a> */}
             <button
-              className="absolute top-2 right-2  bg-opacity-80 border-none text-red-600 text-2xl font-bold rounded-full w-8 h-8 flex items-center justify-center cursor-pointer"
+              className="absolute top-4 right-4 sm:top-6 sm:right-10 bg-opacity-80 border-none text-red-600 text-2xl font-bold rounded-full w-[18px] h-[18px] sm:w-8 sm:h-8 flex items-center justify-center cursor-pointer"
               aria-label="Cerrar"
               onClick={() => setVisible(false)}
             >
